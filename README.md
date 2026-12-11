@@ -6,6 +6,23 @@ This repository contains the code and experimental setup for my Master’s thesi
 > Technische Hochschule Ingolstadt – International Automotive Engineering
 > Author: **Shiv Chaudhary**
 
+<p align="center">
+  <img src="mask2former_/acdc_actual_adverse/fog/overlay.png" width="24%" alt="Fog">
+  <img src="mask2former_/acdc_actual_adverse/rain/overlay.png" width="24%" alt="Rain">
+  <img src="mask2former_/acdc_actual_adverse/snow/overlay.png" width="24%" alt="Snow">
+  <img src="mask2former_/acdc_actual_adverse/night/overlay.png" width="24%" alt="Night">
+  <br><sub>Predictions of the final model on real ACDC scenes: fog · rain · snow · night</sub>
+</p>
+
+### Key results
+
+| Benchmark | mIoU | Note |
+|---|:---:|---|
+| Cityscapes (clear weather) | **0.83** | clear-weather accuracy kept |
+| ACDC (fog, rain, snow, night) | **0.77** | **+14 pp** vs. Cityscapes-only Mask2Former (0.63) |
+
+📄 **[Read the full thesis (PDF)](Report/THI_Master_Thesis_Shiv_Chaudhary_Transformer_Semantic_Segmentation_Adverse_Weather.pdf)** · Fraunhofer IGCV & TH Ingolstadt · December 2025
+
 The work is conceptually based on the DeepLabV3+-based pipeline of
 **Semantic Segmentation under Adverse Conditions: A Weather- and Nighttime-aware Synthetic Data-based Approach** (Kerim et al.)
 but replaces DeepLabV3+ with **Mask2Former (Swin-L)** and focuses on **real-world** adverse conditions (**Cityscapes + ACDC**), not synthetic AWSS.
