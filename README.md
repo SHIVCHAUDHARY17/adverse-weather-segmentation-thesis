@@ -21,7 +21,7 @@ This repository contains the code and experimental setup for my Master’s thesi
 | Cityscapes (clear weather) | **0.83** | clear-weather accuracy kept |
 | ACDC (fog, rain, snow, night) | **0.77** | **+14 pp** vs. Cityscapes-only Mask2Former (0.63) |
 
-📄 **[Read the full thesis (PDF)](Report/THI_Master_Thesis_Shiv_Chaudhary_Transformer_Semantic_Segmentation_Adverse_Weather.pdf)** · Fraunhofer IGCV & TH Ingolstadt · December 2025
+📄 **[Read the full thesis (PDF)](Report/THI_Master_Thesis_Shiv_Chaudhary_Transformer_Semantic_Segmentation_Adverse_Weather.pdf)** · Fraunhofer IVI & TH Ingolstadt · December 2025
 
 The work is conceptually based on the DeepLabV3+-based pipeline of
 **Semantic Segmentation under Adverse Conditions: A Weather- and Nighttime-aware Synthetic Data-based Approach** (Kerim et al.)
